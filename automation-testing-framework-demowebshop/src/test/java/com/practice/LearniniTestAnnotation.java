@@ -1,0 +1,12 @@
+package com.practice;
+
+import org.testng.annotations.Test;
+
+public class LearniniTestAnnotation 
+{
+	@Test
+	void testMethod()
+	{
+		System.out.println("--Executing Test Method--");
+	}
+}

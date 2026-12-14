@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
+  <reporter-output>
+    <line>
+      <![CDATA[TestTest Execution Started]]>
+    </line>
+    <line>
+      <![CDATA[loginAsValidUserTest Started]]>
+    </line>
+    <line>
+      <![CDATA[loginAsValidUserTest Passed]]>
+    </line>
+    <line>
+      <![CDATA[registerAsNewUserTest Started]]>
+    </line>
+    <line>
+      <![CDATA[registerAsNewUserTest Passed]]>
+    </line>
+  </reporter-output>
+  <suite started-at="2026-12-10T10:02:00 IST" name="DWS" finished-at="2026-12-10T10:02:14 IST" duration-ms="14898">
+    <groups>
+      <group name="Regression">
+        <method signature="RegisterTest.registerAsNewUser()[pri:0, instance:com.demowebshop.register.RegisterTest@ba2f4ec]" name="registerAsNewUser" class="com.demowebshop.register.RegisterTest"/>
+      </group> <!-- Regression -->
+      <group name="Smoke">
+        <method signature="LoginTest.loginAsValidUser()[pri:0, instance:com.demowebshop.login.LoginTest@302552ec]" name="loginAsValidUser" class="com.demowebshop.login.LoginTest"/>
+        <method signature="RegisterTest.registerAsNewUser()[pri:0, instance:com.demowebshop.register.RegisterTest@ba2f4ec]" name="registerAsNewUser" class="com.demowebshop.register.RegisterTest"/>
+      </group> <!-- Smoke -->
+    </groups>
+    <test started-at="2026-12-10T10:02:00 IST" name="Test" finished-at="2026-12-10T10:02:14 IST" duration-ms="14898">
+      <class name="com.demowebshop.register.RegisterTest">
+        <test-method is-config="true" signature="configBeforeClass()[pri:0, instance:com.demowebshop.register.RegisterTest@ba2f4ec]" started-at="2026-12-10T10:02:05 IST" name="configBeforeClass" finished-at="2026-12-10T10:02:05 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configBeforeClass -->
+        <test-method is-config="true" signature="configBeforeMethod()[pri:0, instance:com.demowebshop.register.RegisterTest@ba2f4ec]" started-at="2026-12-10T10:02:05 IST" name="configBeforeMethod" finished-at="2026-12-10T10:02:09 IST" duration-ms="4445" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configBeforeMethod -->
+        <test-method signature="registerAsNewUser()[pri:0, instance:com.demowebshop.register.RegisterTest@ba2f4ec]" started-at="2026-12-10T10:02:09 IST" name="registerAsNewUser" finished-at="2026-12-10T10:02:14 IST" duration-ms="4769" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[registerAsNewUserTest Started]]>
+            </line>
+            <line>
+              <![CDATA[registerAsNewUserTest Passed]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- registerAsNewUser -->
+        <test-method is-config="true" signature="configAfterMethod()[pri:0, instance:com.demowebshop.register.RegisterTest@ba2f4ec]" started-at="2026-12-10T10:02:14 IST" name="configAfterMethod" finished-at="2026-12-10T10:02:14 IST" duration-ms="141" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configAfterMethod -->
+        <test-method is-config="true" signature="configAfterClass()[pri:0, instance:com.demowebshop.register.RegisterTest@ba2f4ec]" started-at="2026-12-10T10:02:14 IST" name="configAfterClass" finished-at="2026-12-10T10:02:14 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configAfterClass -->
+      </class> <!-- com.demowebshop.register.RegisterTest -->
+      <class name="com.demowebshop.login.LoginTest">
+        <test-method is-config="true" signature="configBeforeSuite()[pri:0, instance:com.demowebshop.login.LoginTest@302552ec]" started-at="2026-12-10T10:01:59 IST" name="configBeforeSuite" finished-at="2026-12-10T10:02:00 IST" duration-ms="8" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configBeforeSuite -->
+        <test-method is-config="true" signature="configBeforeTest()[pri:0, instance:com.demowebshop.login.LoginTest@302552ec]" started-at="2026-12-10T10:02:00 IST" name="configBeforeTest" finished-at="2026-12-10T10:02:00 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configBeforeTest -->
+        <test-method is-config="true" signature="configBeforeClass()[pri:0, instance:com.demowebshop.login.LoginTest@302552ec]" started-at="2026-12-10T10:02:00 IST" name="configBeforeClass" finished-at="2026-12-10T10:02:00 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configBeforeClass -->
+        <test-method is-config="true" signature="configBeforeMethod()[pri:0, instance:com.demowebshop.login.LoginTest@302552ec]" started-at="2026-12-10T10:02:00 IST" name="configBeforeMethod" finished-at="2026-12-10T10:02:03 IST" duration-ms="3803" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configBeforeMethod -->
+        <test-method signature="loginAsValidUser()[pri:0, instance:com.demowebshop.login.LoginTest@302552ec]" started-at="2026-12-10T10:02:03 IST" name="loginAsValidUser" finished-at="2026-12-10T10:02:05 IST" duration-ms="1529" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[loginAsValidUserTest Started]]>
+            </line>
+            <line>
+              <![CDATA[loginAsValidUserTest Passed]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- loginAsValidUser -->
+        <test-method is-config="true" signature="configAfterMethod()[pri:0, instance:com.demowebshop.login.LoginTest@302552ec]" started-at="2026-12-10T10:02:05 IST" name="configAfterMethod" finished-at="2026-12-10T10:02:05 IST" duration-ms="160" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configAfterMethod -->
+        <test-method is-config="true" signature="configAfterClass()[pri:0, instance:com.demowebshop.login.LoginTest@302552ec]" started-at="2026-12-10T10:02:05 IST" name="configAfterClass" finished-at="2026-12-10T10:02:05 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configAfterClass -->
+        <test-method is-config="true" signature="configAfterTest()[pri:0, instance:com.demowebshop.login.LoginTest@302552ec]" started-at="2026-12-10T10:02:14 IST" name="configAfterTest" finished-at="2026-12-10T10:02:14 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configAfterTest -->
+        <test-method is-config="true" signature="configAfterSuit()[pri:0, instance:com.demowebshop.login.LoginTest@302552ec]" started-at="2026-12-10T10:02:14 IST" name="configAfterSuit" finished-at="2026-12-10T10:02:14 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configAfterSuit -->
+      </class> <!-- com.demowebshop.login.LoginTest -->
+    </test> <!-- Test -->
+  </suite> <!-- DWS -->
+</testng-results>
